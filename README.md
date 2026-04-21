@@ -1,6 +1,6 @@
 ### Hi there 👋,  Shabarish
 #### I am GitHub Readme Generator's creator
-I'm a Frontend Developer with a background in Agricultural Sciences and a passion for building responsive, accessible web applications. While completing my Master’s at the University of Hohenheim, I was introduced to Python and R, which sparked my interest in technology and led to a smooth transition into web development.
+I'm a Full-stack AI Developer with a background in Agricultural Sciences and a passion for building responsive, accessible web applications. While completing my Master’s at the University of Hohenheim, I was introduced to Python and R, which sparked my interest in technology and led to a smooth transition into web development.
 
 Through self-learning and real-world projects, I built a strong foundation in React, TypeScript, Tailwind CSS, and API integration. At BeChange, I developed sustainable, user-friendly interfaces, while my current role at HarvestAi GmbH involves building scalable applications, writing unit tests, collaborating in agile teams, and deploying with AWS.
 
