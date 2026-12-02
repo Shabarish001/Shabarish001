@@ -6,7 +6,7 @@
   <a href="mailto:shabarish.ayyapusetty@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/Shabarish001?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white"/></a>
   <p>Based in Germany · Applied AI · Full-stack engineering · Entrepreneurship</p>
-  <img src="./assets/highlights.svg" width="100%" alt="First place Build and Launch Hackathon; RunPod hackathon winner; enterprise AI engineering; product builder"/>
+  <img src="./assets/achievement-cards-v2.svg" width="100%" alt="First place Build and Launch Hackathon; RunPod hackathon winner; enterprise AI engineering; product builder"/>
 </div>
 
 ## 👋 About me
