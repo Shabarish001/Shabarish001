@@ -6,7 +6,7 @@
   <a href="mailto:shabarish.ayyapusetty@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-DB2777?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/Shabarish001?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white"/></a>
   <p>Based in Germany · Applied AI · Full-stack engineering · Entrepreneurship</p>
-  <img src="./assets/achievement-cards-v2.svg" width="100%" alt="First place Build and Launch Hackathon; RunPod hackathon winner; enterprise AI engineering; product builder"/>
+  <img src="./assets/hackathon-winner-3x.svg" width="100%" alt="3× Hackathon Winner — Layla.ai first place, RunPod winner, SEILA launched in 26 hours"/>
 </div>
 
 ## 👋 About me
@@ -39,7 +39,7 @@ I care about making AI useful beyond a demo: grounded responses, predictable too
 | 🟢 **Professional Headshots AI** | AI-generated professional portraits, GPU workflows and SaaS backend. | [Website](https://www.professionalheadshots.de/) |
 | 🔵 **ITSupportAI** | Enterprise AI diagnostics using reasoning, retrieval and controlled tools. | [Core repository](https://github.com/Shabarish001/CoreITsupportAI) · [Project repository](https://github.com/Shabarish001/itsupportai) |
 
-## 🏆 Hackathons & building
+## 🏆 3× Hackathon Winner
 
 - **1st place — Layla.ai Build & Launch Hackathon:** our team built and launched SEILA in 26 hours and welcomed its first customers.
 - **RunPod hackathon winner:** building with GPU-powered AI infrastructure.
