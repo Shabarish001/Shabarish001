@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208" role="img" aria-labelledby="title">
+<title id="title">3× Hackathon Winner</title>
+<defs><linearGradient id="bg"><stop stop-color="#fff9e8"/><stop offset="1" stop-color="#f2edff"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f5cc59"/><stop offset="1" stop-color="#b77908"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="206" rx="18" fill="url(#bg)" stroke="#d9c8a4"/>
+<rect x="1" y="1" width="7" height="206" rx="3.5" fill="#d4a22c"/>
+<g transform="translate(30 45)">
+<path d="M22 18H5v9c0 23 14 35 33 35M82 18h17v9c0 23-14 35-33 35" fill="none" stroke="#c28b20" stroke-width="6" stroke-linecap="round"/>
+<path d="M20 9h64v29c0 22-12 37-32 37S20 60 20 38Z" fill="url(#gold)"/>
+<path d="M46 74h12v24H46z" fill="#b77908"/><rect x="29" y="96" width="46" height="9" rx="4" fill="url(#gold)"/>
+<path d="m52 24 6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#97651b"/>
+<path d="m92 0 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#c89626"/>
+<path d="m8 112 2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#8b5cf6"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="146" y="127" font-size="82" font-weight="800" fill="#a96e09">3×</text>
+<text x="253" y="87" font-size="27" font-weight="800" letter-spacing="0.5" fill="#33214f">HACKATHON</text>
+<text x="253" y="119" font-size="27" font-weight="800" letter-spacing="0.5" fill="#33214f">WINNER</text>
+<text x="253" y="145" font-size="13" fill="#655875">Build fast. Ship real products.</text>
+<path d="M490 28V180" stroke="#d5c9e6" stroke-width="1.5"/>
+<g transform="translate(511 22)"><rect width="465" height="46" rx="10" fill="#fffdf7" stroke="#e9d7a5"/><circle cx="20" cy="23" r="6" fill="#d4a22c"/><text x="37" y="28" font-size="16" fill="#50370e"><tspan font-weight="700">1st place</tspan><tspan> · Layla.ai Build &amp; Launch Hackathon</tspan></text></g>
+<g transform="translate(511 81)"><rect width="465" height="46" rx="10" fill="#f3edff" stroke="#d8c8f5"/><circle cx="20" cy="23" r="6" fill="#8b5cf6"/><text x="37" y="28" font-size="16" fill="#4a2d78"><tspan font-weight="700">RunPod</tspan><tspan> · Hackathon winner</tspan></text></g>
+<g transform="translate(511 140)"><rect width="465" height="46" rx="10" fill="#eaf9f4" stroke="#bce6d6"/><circle cx="20" cy="23" r="6" fill="#16a37b"/><text x="37" y="28" font-size="16" fill="#175c48"><tspan font-weight="700">26 hours</tspan><tspan> · From idea to launch with SEILA</tspan></text></g>
+</g></svg>
